@@ -4,12 +4,10 @@ Data, devices, networks, and resources are up, accessible, and working correctly
 * Four nines (99.99%) allows 52.6 minutes of downtime per year.
 * Five nines (99.999%) allows only 5.26 minutes of downtime per year.
 More nines promised require more redundancy and engineering to deliver that level of availability.
-
 ## Three Reasons High Availability Matters
 * To ensure business continuity
 * To maintain customer trust
 * To protect an organization's reputation*
-
 ## [[Redundancy]]
 Having duplicate components ready to take over if the primary one fails
 ### For Major Types of Redundancy
