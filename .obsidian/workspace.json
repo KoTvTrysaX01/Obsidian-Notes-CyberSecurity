@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CompTIA Security+/Section 2 - Fundamentals of Security/Authorization.md",
+                "file": "CompTIA Security+/Section 3 - Threat Actors/Insider Threats.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Authorization"
+              "title": "Insider Threats"
             }
           }
         ]
@@ -199,7 +199,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 799.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -213,34 +213,46 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c5060ac967c23354",
+  "active": "df311e0461698e6e",
   "lastOpenFiles": [
+    "CompTIA Security+/Section 3 - Threat Actors/Insider Threats.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Nation-State Actors.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Organized Crime.md",
+    "Concepts/- As a Service.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Hacktivists.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Unskilled Attackers.md",
+    "Concepts/DDoS-as-a-Service.md",
+    "attachments/Pasted image 20261204181048.png",
+    "attachments/Pasted image 20261204180928.png",
+    "Concepts/Distributed Denial-Of-Service.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Threat Actor Attributes.md",
+    "attachments/Pasted image 20261204175900.png",
+    "attachments/Pasted image 20261204175705.png",
+    "attachments/Pasted image 20261204175227.png",
+    "CompTIA Security+/Section 2 - Fundamentals of Security/Zero Trust.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Threat Actor Motivations.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Threat Actors.md",
+    "CompTIA Security+/Section 2 - Fundamentals of Security/Fundamentals of Security.md",
+    "CompTIA Security+/Section 2 - Fundamentals of Security/Availability.md",
+    "CompTIA Security+/Section 1 - Introduction/Exam Tips.md",
+    "CompTIA Security+/Section 2 - Fundamentals of Security/Control Types.md",
+    "attachments/Pasted image 20261204165810.png",
+    "CompTIA Security+/Section 2 - Fundamentals of Security/Control Categories.md",
+    "attachments/Pasted image 20261204162645.png",
+    "attachments/Pasted image 20261204161850.png",
     "CompTIA Security+/Section 2 - Fundamentals of Security/Authentication.md",
+    "CompTIA Security+/Section 2 - Fundamentals of Security/Accounting.md",
     "CompTIA Security+/Section 2 - Fundamentals of Security/Authorization.md",
+    "Multi-factor Authentication.md",
+    "attachments/Pasted image 20261204155035.png",
+    "attachments/Pasted image 20261204154955.png",
+    "CompTIA Security+/Section 2 - Fundamentals of Security/Defense in Depth.md",
+    "CompTIA Security+/Section 2 - Fundamentals of Security/Least Privilege.md",
     "CompTIA Security+/Section 2 - Fundamentals of Security/Non-Repudiation.md",
     "CompTIA Security+/Section 2 - Fundamentals of Security/Threats and Vulnerabilities.md",
     "CompTIA Security+/Section 2 - Fundamentals of Security/Integrity.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Funtamentals of Security.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Availability.md",
-    "Training and Awareness.md",
-    "Concepts/Digital signatures.md",
-    "Concepts/Hashing.md",
-    "Concepts/Checksums.md",
-    "Concepts/Access controls.md",
-    "Resilience.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Confidentiality.md",
-    "Interview Questions.md",
-    "Concepts/Regular audits.md",
-    "Concepts/Redundancy.md",
-    "attachments/Pasted image 20261127141144.png",
     "attachments",
-    "CompTIA Security+/Section 1 - Introduction/Exam Tips.md",
     "CompTIA Security+/Section 2 - Fundamentals of Security",
-    "attachments/Pasted image 20261125172810.png",
-    "attachments/Pasted image 20261125172637.png",
-    "README.md",
-    "Concepts/Interview Questions.md",
-    "Concepts/OSI Model.md",
     "IES San Vicente/Análisis Forense Informático/Tema 2 - Windows/CTFs",
     "Concepts",
     "IES San Vicente/Análisis Forense Informático/Tema 2 - Windows",
@@ -248,8 +260,6 @@
     "IES San Vicente/Hacking Ético",
     "IES San Vicente/Bastionado de Redes y Sistemas",
     "IES San Vicente/Análisis Forense Informático",
-    "IES San Vicente/Puesta en Producción Segura",
-    "Welcome.md",
-    "CompTIA Security+/S.md"
+    "IES San Vicente/Puesta en Producción Segura"
   ]
 }
