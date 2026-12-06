@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CompTIA Security+/Section 3 - Threat Actors/Insider Threats.md",
+                "file": "CompTIA Security+/Section 3 - Threat Actors/Competitors.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Insider Threats"
+              "title": "Competitors"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 256.5
   },
   "right": {
     "id": "84e9e326a696c332",
@@ -199,7 +199,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 799.5
+    "width": 273.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -213,8 +213,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "df311e0461698e6e",
+  "active": "c5060ac967c23354",
   "lastOpenFiles": [
+    "CompTIA Security+/Section 3 - Threat Actors/Competitors.md",
     "CompTIA Security+/Section 3 - Threat Actors/Insider Threats.md",
     "CompTIA Security+/Section 3 - Threat Actors/Nation-State Actors.md",
     "CompTIA Security+/Section 3 - Threat Actors/Organized Crime.md",
@@ -250,7 +251,6 @@
     "CompTIA Security+/Section 2 - Fundamentals of Security/Least Privilege.md",
     "CompTIA Security+/Section 2 - Fundamentals of Security/Non-Repudiation.md",
     "CompTIA Security+/Section 2 - Fundamentals of Security/Threats and Vulnerabilities.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Integrity.md",
     "attachments",
     "CompTIA Security+/Section 2 - Fundamentals of Security",
     "IES San Vicente/Análisis Forense Informático/Tema 2 - Windows/CTFs",
