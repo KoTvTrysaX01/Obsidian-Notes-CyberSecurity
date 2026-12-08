@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "77177510bdf4e00a",
+        "id": "75642e6e62efd09e",
         "type": "tabs",
         "children": [
           {
-            "id": "c5060ac967c23354",
+            "id": "046f674663d81007",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CompTIA Security+/Section 3 - Threat Actors/Competitors.md",
+                "file": "SSA/UD2 - Regresión lineal/Resumen del Análisis de Regresión Lineal (Boston Housing)​.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Competitors"
+              "title": "Resumen del Análisis de Regresión Lineal (Boston Housing)​"
             }
           }
         ]
@@ -40,13 +40,13 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTimeReverse",
+                "sortOrder": "byModifiedTimeReverse",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de archivos"
             }
           },
           {
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#OBJ_1_1",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -63,7 +63,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Search"
+              "title": "Buscar"
             }
           },
           {
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 256.5
+    "width": 200
   },
   "right": {
     "id": "84e9e326a696c332",
@@ -93,53 +93,6 @@
         "id": "d815ba6654b22fe2",
         "type": "tabs",
         "children": [
-          {
-            "id": "e90ed1fef1975317",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "file": "Concepts/OSI Model.md",
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "Backlinks"
-            }
-          },
-          {
-            "id": "7b276df4996355b9",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "Concepts/OSI Model.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "Outgoing links"
-            }
-          },
-          {
-            "id": "6b8505f1ee858170",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Concepts/Hashing.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Hashing"
-            }
-          },
           {
             "id": "fa84a23c9a204f4f",
             "type": "leaf",
@@ -152,11 +105,52 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "Tags"
+              "title": "Etiquetas"
             }
           },
           {
-            "id": "f5b4e9ba2eb77161",
+            "id": "26549c6d925025b9",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          },
+          {
+            "id": "2e7b3d41a80ffec1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "60598775eaf50157",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "7c7a43af3edf78d9",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -166,100 +160,89 @@
                 "searchQuery": ""
               },
               "icon": "lucide-archive",
-              "title": "All properties"
+              "title": "Todas las propiedades"
             }
           },
           {
-            "id": "325a71c57406b900",
+            "id": "6ea5b25ada839779",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "CompTIA Security+/Section 2 - Fundamentals of Security/Confidentiality.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
-            }
-          },
-          {
-            "id": "df311e0461698e6e",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Esquema"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 273.5
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "graph:Open graph view": false,
+      "graph:Abrir vista gráfica": false,
+      "switcher:Abrir selector rápido": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c5060ac967c23354",
+  "active": "046f674663d81007",
   "lastOpenFiles": [
-    "CompTIA Security+/Section 3 - Threat Actors/Competitors.md",
-    "CompTIA Security+/Section 3 - Threat Actors/Insider Threats.md",
-    "CompTIA Security+/Section 3 - Threat Actors/Nation-State Actors.md",
-    "CompTIA Security+/Section 3 - Threat Actors/Organized Crime.md",
-    "Concepts/- As a Service.md",
-    "CompTIA Security+/Section 3 - Threat Actors/Hacktivists.md",
-    "CompTIA Security+/Section 3 - Threat Actors/Unskilled Attackers.md",
-    "Concepts/DDoS-as-a-Service.md",
-    "attachments/Pasted image 20261204181048.png",
-    "attachments/Pasted image 20261204180928.png",
-    "Concepts/Distributed Denial-Of-Service.md",
-    "CompTIA Security+/Section 3 - Threat Actors/Threat Actor Attributes.md",
-    "attachments/Pasted image 20261204175900.png",
-    "attachments/Pasted image 20261204175705.png",
-    "attachments/Pasted image 20261204175227.png",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Zero Trust.md",
-    "CompTIA Security+/Section 3 - Threat Actors/Threat Actor Motivations.md",
-    "CompTIA Security+/Section 3 - Threat Actors/Threat Actors.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Fundamentals of Security.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Availability.md",
+    "SSA/UD2 - Regresión lineal/Resumen del Regresión Lineal Simple y Logística.md",
+    "SSA/UD2 - Regresión lineal/Resumen de Análisis de Incidentes de Ciberseguridad.md",
+    "SSA/UD2 - Regresión lineal/Resumen del Análisis de Regresión Lineal (Boston Housing)​.md",
+    "SSA/UD2 - Regresión lineal/Regresión lineal.md",
+    "SSA/Resumen del Reducción de dimensionalidad.md",
+    "SSA/Google Notebook Quiz.md",
+    "SSA/UD3 - EDA (Preparación de datos))/Resumen - EDA.md",
+    "SSA/UD3 - EDA (Preparación de datos))/Resumen del Procesamiento de Datos (Titanic Dataset).md",
+    "SSA/UD3 - EDA (Preparación de datos))/Resumen del Normalización.md",
+    "SSA/UD3 - EDA (Preparación de datos))",
+    "SSA/UD2 - Regresión lineal/Resumen del Detección de Phishing mediante Regresión Logística.md",
+    "SSA/UD2 - Regresión lineal/Resumen del Clasificación de Tipos de Vidrio.md",
+    "attachments/Pasted image 20261207233454.png",
+    "attachments/Pasted image 20261207233421.png",
+    "attachments/Pasted image 20261207233136.png",
+    "attachments/Pasted image 20261207233006.png",
+    "attachments/Pasted image 20261207232122.png",
+    "attachments/Pasted image 20261207230131.png",
+    "attachments/Pasted image 20261207230003.png",
+    "SSA/UD1 - Explicación de IA/SSA em Ciberseguridad.md",
+    "SSA/UD2 - Regresión lineal",
+    "SSA/UD1 - Explicación de IA/IA, Fuerte, Débil y modelos.md",
+    "SSA/UD1 - Explicación de IA/Terminología.md",
+    "attachments/Pasted image 20261206173243.png",
+    "attachments/Pasted image 20261206173235.png",
+    "attachments/Pasted image 20261206173225.png",
     "CompTIA Security+/Section 1 - Introduction/Exam Tips.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Control Types.md",
-    "attachments/Pasted image 20261204165810.png",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Control Categories.md",
-    "attachments/Pasted image 20261204162645.png",
-    "attachments/Pasted image 20261204161850.png",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Authentication.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Accounting.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Authorization.md",
-    "Multi-factor Authentication.md",
-    "attachments/Pasted image 20261204155035.png",
-    "attachments/Pasted image 20261204154955.png",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Defense in Depth.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Least Privilege.md",
+    "CompTIA Security+/Section 2 - Fundamentals of Security/Integrity.md",
     "CompTIA Security+/Section 2 - Fundamentals of Security/Non-Repudiation.md",
-    "CompTIA Security+/Section 2 - Fundamentals of Security/Threats and Vulnerabilities.md",
+    "SSA/UD1 - Explicación de IA",
+    "SSA",
+    "Training and Awareness.md",
+    "Resilience.md",
+    "Concepts/Distributed Denial-Of-Service.md",
+    "Concepts/DDoS-as-a-Service.md",
+    "Concepts/- As a Service.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Unskilled Attackers.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Threat Actors.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Threat Actor Motivations.md",
+    "CompTIA Security+/Section 3 - Threat Actors/Threat Actor Attributes.md",
+    "CompTIA Security+/Section 3 - Threat Actors",
     "attachments",
     "CompTIA Security+/Section 2 - Fundamentals of Security",
     "IES San Vicente/Análisis Forense Informático/Tema 2 - Windows/CTFs",
     "Concepts",
-    "IES San Vicente/Análisis Forense Informático/Tema 2 - Windows",
-    "IES San Vicente/Sistemas de Aprendizaje Automático",
-    "IES San Vicente/Hacking Ético",
-    "IES San Vicente/Bastionado de Redes y Sistemas",
-    "IES San Vicente/Análisis Forense Informático",
-    "IES San Vicente/Puesta en Producción Segura"
+    "IES San Vicente/Análisis Forense Informático/Tema 2 - Windows"
   ]
 }
