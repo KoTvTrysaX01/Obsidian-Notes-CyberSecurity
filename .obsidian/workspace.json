@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SSA/Quiz 3.md",
+                "file": "SSA/Resumen del Preparación de datos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Quiz 3"
+              "title": "Resumen del Preparación de datos"
             }
           }
         ]
@@ -198,23 +198,24 @@
   },
   "active": "046f674663d81007",
   "lastOpenFiles": [
-    "SSA/Sin título 1.md",
-    "SSA/Quiz 3.md",
-    "SSA/Quiz 2.md",
-    "SSA/UD3 - EDA (Preparación de datos))/Resumen del Preparación de datos.md",
-    "SSA/UD2 - Regresión lineal/Resumen del Regresión Lineal Simple y Logística.md",
-    "SSA/UD2 - Regresión lineal/Resumen ejercicios.md",
-    "SSA/UD3 - EDA (Preparación de datos))/Resumen del Procesamiento de Datos (Titanic Dataset).md",
-    "attachments/Pasted image 20261209002320.png",
-    "SSA/UD3 - EDA (Preparación de datos))/Resumen del Normalización.md",
     "SSA/UD3 - EDA (Preparación de datos))/Resumen - EDA.md",
+    "SSA/Resumen del Preparación de datos.md",
+    "SSA/Quiz 3.md",
+    "SSA/Resumen del Regresión Lineal Simple y Logística.md",
     "SSA/UD2 - Regresión lineal/Resumen del Análisis de Regresión Lineal (Boston Housing)​.md",
-    "SSA/UD2 - Regresión lineal/Resumen de Análisis de Incidentes de Ciberseguridad.md",
-    "SSA/UD2 - Regresión lineal/Regresión lineal.md",
-    "SSA/Resumen del Reducción de dimensionalidad.md",
-    "SSA/UD3 - EDA (Preparación de datos))",
     "SSA/UD2 - Regresión lineal/Resumen del Detección de Phishing mediante Regresión Logística.md",
+    "SSA/UD2 - Regresión lineal/Resumen de Análisis de Incidentes de Ciberseguridad.md",
+    "SSA/UD3 - EDA (Preparación de datos))/Resumen del Procesamiento de Datos (Titanic Dataset).md",
+    "SSA/UD3 - EDA (Preparación de datos))/Resumen del Normalización.md",
+    "SSA/UD4 - Reducción de dimensionalidad/Resumen del Reducción de dimensionalidad.md",
+    "SSA/UD4 - Reducción de dimensionalidad",
     "SSA/UD2 - Regresión lineal/Resumen del Clasificación de Tipos de Vidrio.md",
+    "SSA/UD2 - Regresión lineal/Regresión lineal.md",
+    "SSA/Quiz 2.md",
+    "SSA/Sin título 1.md",
+    "SSA/UD2 - Regresión lineal/Resumen ejercicios.md",
+    "attachments/Pasted image 20261209002320.png",
+    "SSA/UD3 - EDA (Preparación de datos))",
     "attachments/Pasted image 20261207233454.png",
     "attachments/Pasted image 20261207233421.png",
     "attachments/Pasted image 20261207233136.png",
@@ -237,12 +238,10 @@
     "Resilience.md",
     "Concepts/Distributed Denial-Of-Service.md",
     "Concepts/DDoS-as-a-Service.md",
-    "Concepts/- As a Service.md",
     "CompTIA Security+/Section 3 - Threat Actors",
     "attachments",
     "CompTIA Security+/Section 2 - Fundamentals of Security",
     "IES San Vicente/Análisis Forense Informático/Tema 2 - Windows/CTFs",
-    "Concepts",
-    "IES San Vicente/Análisis Forense Informático/Tema 2 - Windows"
+    "Concepts"
   ]
 }
